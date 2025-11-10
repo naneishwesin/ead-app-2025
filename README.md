@@ -13,6 +13,9 @@ pnpm dev
 # or
 bun dev
 ```
+git blame 
+git commit -am "...."
+
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
